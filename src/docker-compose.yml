@@ -1,0 +1,32 @@
+version: "3.8"
+
+services:
+  lfy-casdoor:
+    image: casbin/casdoor:4.38.0
+    container_name: lfy-casdoor
+    restart: unless-stopped
+    user: "1000:1000"
+    ports:
+      - "18101:8000"
+    volumes:
+      - ./data:/data
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      - driverName=sqlite
+      - dataSourceName=/data/casdoor.db
+      - ldapServerPort=0
+      - ldapsServerPort=0
+      - radiusServerPort=0
+      - socks5Proxy=
+      - 'logConfig={"adapter":"console"}'
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8000/api/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18101
+    protocol: http

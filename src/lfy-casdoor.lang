@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Casdoor（社区打包版）"
+auth = "LFY"
+descript = "开源自托管统一身份认证与单点登录（IAM / SSO）平台，支持 OAuth 2.0、OIDC、SAML、CAS、WebAuthn 与多因素认证，内置 Web 管理界面并默认使用本地 SQLite 零外部数据库开箱运行，所有用户与密钥数据保存在本地 NAS 中。本应用基于开源项目 Casdoor（Apache-2.0）打包，非官方出品。上游项目：https://github.com/casdoor/casdoor"
+release_note = "1. 首次发布 4.38.0，原样引用官方 Docker Hub 多架构镜像 casbin/casdoor:4.38.0（支持 x86_64 / aarch64）。</br>2. 默认以非 root 用户（UID/GID 1000:1000）离线运行，启用内置纯 Go SQLite 持久化挂载 ./data:/data（/data/casdoor.db），关闭未映射特权 LDAP/LDAPS 与 RADIUS 端口，日志输出至 stdout，内置 /api/health 健康检查。"
+important = "需先在 TOS 应用中心安装并启用 DockerEngine，默认映射端口 18101。安全警告：首次启动后请立即在可信内网打开 http://<NAS_IP>:18101 为内置管理员 built-in/admin 设置强密码（切勿在完成初始化设密前暴露到公网；若从旧库迁移存在默认密码 123 请立刻修改），并建议公网 SSO 部署时前置 HTTPS 反向代理及配置 origin。"
+
+[zh-hk]
+name = "Casdoor（社群打包版）"
+auth = "LFY"
+descript = "開源自託管統一身分驗證與單一登入（IAM / SSO）平台，支援 OAuth 2.0、OIDC、SAML、CAS、WebAuthn 與多因素驗證，內建 Web 管理介面並預設使用本地 SQLite 零外部資料庫開箱執行，所有使用者與金鑰資料儲存在本地 NAS 中。本應用基於開源專案 Casdoor（Apache-2.0）打包，非官方出品。上游專案：https://github.com/casdoor/casdoor"
+release_note = "1. 首次發佈 4.38.0，原樣引用官方 Docker Hub 多架構映像 casbin/casdoor:4.38.0（支援 x86_64 / aarch64）。</br>2. 預設以非 root 使用者（UID/GID 1000:1000）離線執行，啟用內建純 Go SQLite 持久化掛載 ./data:/data（/data/casdoor.db），停用未對應特權 LDAP/LDAPS 與 RADIUS 連接埠，日誌輸出至 stdout，內建 /api/health 健康檢查。"
+important = "需先在 TOS 應用中心安裝並啟用 DockerEngine，預設對應連接埠 18101。安全警告：首次啟動後請立即於可信區域網路開啟 http://<NAS_IP>:18101 為內建管理員 built-in/admin 設定強密碼（切勿在完成初始化設密前暴露至公網；若從舊資料庫移轉存在預設密碼 123 請立刻修改），並建議公網 SSO 部署時前置 HTTPS 反向代理及設定 origin。"
+
+[en-us]
+name = "Casdoor (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted Identity and Access Management (IAM) and Single Sign-On (SSO) platform supporting OAuth 2.0, OIDC, SAML, CAS, WebAuthn, and MFA with a built-in Web UI and embedded SQLite storage on your local NAS. Unofficial third-party package based on the open-source Casdoor project (Apache-2.0 License). Upstream: https://github.com/casdoor/casdoor"
+release_note = "1. Initial release 4.38.0, unmodified packaging of the official Docker Hub multi-arch image casbin/casdoor:4.38.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1000:1000) with built-in SQLite persisted at ./data:/data (/data/casdoor.db), privileged LDAP/LDAPS and unused RADIUS listeners disabled, console logging, and /api/health healthcheck."
+important = "Requires DockerEngine from TOS App Center (port 18101). SECURITY WARNING: Immediately open http://<NAS_IP>:18101 on a trusted LAN after first start to set a strong password for built-in/admin before exposing the service (if migrating an older database with default password 123, change it immediately). Use an HTTPS reverse proxy and set the origin environment variable for public SSO deployments."
+
+[ko-kr]
+name = "Casdoor (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted Identity and Access Management (IAM) and Single Sign-On (SSO) platform supporting OAuth 2.0, OIDC, SAML, CAS, WebAuthn, and MFA with a built-in Web UI and embedded SQLite storage on your local NAS. Unofficial third-party package based on the open-source Casdoor project (Apache-2.0 License). Upstream: https://github.com/casdoor/casdoor"
+release_note = "1. Initial release 4.38.0, unmodified packaging of the official Docker Hub multi-arch image casbin/casdoor:4.38.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1000:1000) with built-in SQLite persisted at ./data:/data (/data/casdoor.db), privileged LDAP/LDAPS and unused RADIUS listeners disabled, console logging, and /api/health healthcheck."
+important = "Requires DockerEngine from TOS App Center (port 18101). SECURITY WARNING: Immediately open http://<NAS_IP>:18101 on a trusted LAN after first start to set a strong password for built-in/admin before exposing the service (if migrating an older database with default password 123, change it immediately). Use an HTTPS reverse proxy and set the origin environment variable for public SSO deployments."
+
+[ja-jp]
+name = "Casdoor (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted Identity and Access Management (IAM) and Single Sign-On (SSO) platform supporting OAuth 2.0, OIDC, SAML, CAS, WebAuthn, and MFA with a built-in Web UI and embedded SQLite storage on your local NAS. Unofficial third-party package based on the open-source Casdoor project (Apache-2.0 License). Upstream: https://github.com/casdoor/casdoor"
+release_note = "1. Initial release 4.38.0, unmodified packaging of the official Docker Hub multi-arch image casbin/casdoor:4.38.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1000:1000) with built-in SQLite persisted at ./data:/data (/data/casdoor.db), privileged LDAP/LDAPS and unused RADIUS listeners disabled, console logging, and /api/health healthcheck."
+important = "Requires DockerEngine from TOS App Center (port 18101). SECURITY WARNING: Immediately open http://<NAS_IP>:18101 on a trusted LAN after first start to set a strong password for built-in/admin before exposing the service (if migrating an older database with default password 123, change it immediately). Use an HTTPS reverse proxy and set the origin environment variable for public SSO deployments."
+
+[de-de]
+name = "Casdoor (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted Identity and Access Management (IAM) and Single Sign-On (SSO) platform supporting OAuth 2.0, OIDC, SAML, CAS, WebAuthn, and MFA with a built-in Web UI and embedded SQLite storage on your local NAS. Unofficial third-party package based on the open-source Casdoor project (Apache-2.0 License). Upstream: https://github.com/casdoor/casdoor"
+release_note = "1. Initial release 4.38.0, unmodified packaging of the official Docker Hub multi-arch image casbin/casdoor:4.38.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1000:1000) with built-in SQLite persisted at ./data:/data (/data/casdoor.db), privileged LDAP/LDAPS and unused RADIUS listeners disabled, console logging, and /api/health healthcheck."
+important = "Requires DockerEngine from TOS App Center (port 18101). SECURITY WARNING: Immediately open http://<NAS_IP>:18101 on a trusted LAN after first start to set a strong password for built-in/admin before exposing the service (if migrating an older database with default password 123, change it immediately). Use an HTTPS reverse proxy and set the origin environment variable for public SSO deployments."
+
+[fr-fr]
+name = "Casdoor (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted Identity and Access Management (IAM) and Single Sign-On (SSO) platform supporting OAuth 2.0, OIDC, SAML, CAS, WebAuthn, and MFA with a built-in Web UI and embedded SQLite storage on your local NAS. Unofficial third-party package based on the open-source Casdoor project (Apache-2.0 License). Upstream: https://github.com/casdoor/casdoor"
+release_note = "1. Initial release 4.38.0, unmodified packaging of the official Docker Hub multi-arch image casbin/casdoor:4.38.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1000:1000) with built-in SQLite persisted at ./data:/data (/data/casdoor.db), privileged LDAP/LDAPS and unused RADIUS listeners disabled, console logging, and /api/health healthcheck."
+important = "Requires DockerEngine from TOS App Center (port 18101). SECURITY WARNING: Immediately open http://<NAS_IP>:18101 on a trusted LAN after first start to set a strong password for built-in/admin before exposing the service (if migrating an older database with default password 123, change it immediately). Use an HTTPS reverse proxy and set the origin environment variable for public SSO deployments."
+
+[it-it]
+name = "Casdoor (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted Identity and Access Management (IAM) and Single Sign-On (SSO) platform supporting OAuth 2.0, OIDC, SAML, CAS, WebAuthn, and MFA with a built-in Web UI and embedded SQLite storage on your local NAS. Unofficial third-party package based on the open-source Casdoor project (Apache-2.0 License). Upstream: https://github.com/casdoor/casdoor"
+release_note = "1. Initial release 4.38.0, unmodified packaging of the official Docker Hub multi-arch image casbin/casdoor:4.38.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1000:1000) with built-in SQLite persisted at ./data:/data (/data/casdoor.db), privileged LDAP/LDAPS and unused RADIUS listeners disabled, console logging, and /api/health healthcheck."
+important = "Requires DockerEngine from TOS App Center (port 18101). SECURITY WARNING: Immediately open http://<NAS_IP>:18101 on a trusted LAN after first start to set a strong password for built-in/admin before exposing the service (if migrating an older database with default password 123, change it immediately). Use an HTTPS reverse proxy and set the origin environment variable for public SSO deployments."
+
+[es-es]
+name = "Casdoor (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted Identity and Access Management (IAM) and Single Sign-On (SSO) platform supporting OAuth 2.0, OIDC, SAML, CAS, WebAuthn, and MFA with a built-in Web UI and embedded SQLite storage on your local NAS. Unofficial third-party package based on the open-source Casdoor project (Apache-2.0 License). Upstream: https://github.com/casdoor/casdoor"
+release_note = "1. Initial release 4.38.0, unmodified packaging of the official Docker Hub multi-arch image casbin/casdoor:4.38.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1000:1000) with built-in SQLite persisted at ./data:/data (/data/casdoor.db), privileged LDAP/LDAPS and unused RADIUS listeners disabled, console logging, and /api/health healthcheck."
+important = "Requires DockerEngine from TOS App Center (port 18101). SECURITY WARNING: Immediately open http://<NAS_IP>:18101 on a trusted LAN after first start to set a strong password for built-in/admin before exposing the service (if migrating an older database with default password 123, change it immediately). Use an HTTPS reverse proxy and set the origin environment variable for public SSO deployments."
+
+[hu-hu]
+name = "Casdoor (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted Identity and Access Management (IAM) and Single Sign-On (SSO) platform supporting OAuth 2.0, OIDC, SAML, CAS, WebAuthn, and MFA with a built-in Web UI and embedded SQLite storage on your local NAS. Unofficial third-party package based on the open-source Casdoor project (Apache-2.0 License). Upstream: https://github.com/casdoor/casdoor"
+release_note = "1. Initial release 4.38.0, unmodified packaging of the official Docker Hub multi-arch image casbin/casdoor:4.38.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1000:1000) with built-in SQLite persisted at ./data:/data (/data/casdoor.db), privileged LDAP/LDAPS and unused RADIUS listeners disabled, console logging, and /api/health healthcheck."
+important = "Requires DockerEngine from TOS App Center (port 18101). SECURITY WARNING: Immediately open http://<NAS_IP>:18101 on a trusted LAN after first start to set a strong password for built-in/admin before exposing the service (if migrating an older database with default password 123, change it immediately). Use an HTTPS reverse proxy and set the origin environment variable for public SSO deployments."
+
+[pl-pl]
+name = "Casdoor (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted Identity and Access Management (IAM) and Single Sign-On (SSO) platform supporting OAuth 2.0, OIDC, SAML, CAS, WebAuthn, and MFA with a built-in Web UI and embedded SQLite storage on your local NAS. Unofficial third-party package based on the open-source Casdoor project (Apache-2.0 License). Upstream: https://github.com/casdoor/casdoor"
+release_note = "1. Initial release 4.38.0, unmodified packaging of the official Docker Hub multi-arch image casbin/casdoor:4.38.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1000:1000) with built-in SQLite persisted at ./data:/data (/data/casdoor.db), privileged LDAP/LDAPS and unused RADIUS listeners disabled, console logging, and /api/health healthcheck."
+important = "Requires DockerEngine from TOS App Center (port 18101). SECURITY WARNING: Immediately open http://<NAS_IP>:18101 on a trusted LAN after first start to set a strong password for built-in/admin before exposing the service (if migrating an older database with default password 123, change it immediately). Use an HTTPS reverse proxy and set the origin environment variable for public SSO deployments."
+
+[tr-tr]
+name = "Casdoor (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted Identity and Access Management (IAM) and Single Sign-On (SSO) platform supporting OAuth 2.0, OIDC, SAML, CAS, WebAuthn, and MFA with a built-in Web UI and embedded SQLite storage on your local NAS. Unofficial third-party package based on the open-source Casdoor project (Apache-2.0 License). Upstream: https://github.com/casdoor/casdoor"
+release_note = "1. Initial release 4.38.0, unmodified packaging of the official Docker Hub multi-arch image casbin/casdoor:4.38.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1000:1000) with built-in SQLite persisted at ./data:/data (/data/casdoor.db), privileged LDAP/LDAPS and unused RADIUS listeners disabled, console logging, and /api/health healthcheck."
+important = "Requires DockerEngine from TOS App Center (port 18101). SECURITY WARNING: Immediately open http://<NAS_IP>:18101 on a trusted LAN after first start to set a strong password for built-in/admin before exposing the service (if migrating an older database with default password 123, change it immediately). Use an HTTPS reverse proxy and set the origin environment variable for public SSO deployments."
+
+[ru-ru]
+name = "Casdoor (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted Identity and Access Management (IAM) and Single Sign-On (SSO) platform supporting OAuth 2.0, OIDC, SAML, CAS, WebAuthn, and MFA with a built-in Web UI and embedded SQLite storage on your local NAS. Unofficial third-party package based on the open-source Casdoor project (Apache-2.0 License). Upstream: https://github.com/casdoor/casdoor"
+release_note = "1. Initial release 4.38.0, unmodified packaging of the official Docker Hub multi-arch image casbin/casdoor:4.38.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1000:1000) with built-in SQLite persisted at ./data:/data (/data/casdoor.db), privileged LDAP/LDAPS and unused RADIUS listeners disabled, console logging, and /api/health healthcheck."
+important = "Requires DockerEngine from TOS App Center (port 18101). SECURITY WARNING: Immediately open http://<NAS_IP>:18101 on a trusted LAN after first start to set a strong password for built-in/admin before exposing the service (if migrating an older database with default password 123, change it immediately). Use an HTTPS reverse proxy and set the origin environment variable for public SSO deployments."
+
+[pt-pt]
+name = "Casdoor (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted Identity and Access Management (IAM) and Single Sign-On (SSO) platform supporting OAuth 2.0, OIDC, SAML, CAS, WebAuthn, and MFA with a built-in Web UI and embedded SQLite storage on your local NAS. Unofficial third-party package based on the open-source Casdoor project (Apache-2.0 License). Upstream: https://github.com/casdoor/casdoor"
+release_note = "1. Initial release 4.38.0, unmodified packaging of the official Docker Hub multi-arch image casbin/casdoor:4.38.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1000:1000) with built-in SQLite persisted at ./data:/data (/data/casdoor.db), privileged LDAP/LDAPS and unused RADIUS listeners disabled, console logging, and /api/health healthcheck."
+important = "Requires DockerEngine from TOS App Center (port 18101). SECURITY WARNING: Immediately open http://<NAS_IP>:18101 on a trusted LAN after first start to set a strong password for built-in/admin before exposing the service (if migrating an older database with default password 123, change it immediately). Use an HTTPS reverse proxy and set the origin environment variable for public SSO deployments."
+
+[cs-cz]
+name = "Casdoor (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted Identity and Access Management (IAM) and Single Sign-On (SSO) platform supporting OAuth 2.0, OIDC, SAML, CAS, WebAuthn, and MFA with a built-in Web UI and embedded SQLite storage on your local NAS. Unofficial third-party package based on the open-source Casdoor project (Apache-2.0 License). Upstream: https://github.com/casdoor/casdoor"
+release_note = "1. Initial release 4.38.0, unmodified packaging of the official Docker Hub multi-arch image casbin/casdoor:4.38.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1000:1000) with built-in SQLite persisted at ./data:/data (/data/casdoor.db), privileged LDAP/LDAPS and unused RADIUS listeners disabled, console logging, and /api/health healthcheck."
+important = "Requires DockerEngine from TOS App Center (port 18101). SECURITY WARNING: Immediately open http://<NAS_IP>:18101 on a trusted LAN after first start to set a strong password for built-in/admin before exposing the service (if migrating an older database with default password 123, change it immediately). Use an HTTPS reverse proxy and set the origin environment variable for public SSO deployments."
+
+[da-dk]
+name = "Casdoor (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted Identity and Access Management (IAM) and Single Sign-On (SSO) platform supporting OAuth 2.0, OIDC, SAML, CAS, WebAuthn, and MFA with a built-in Web UI and embedded SQLite storage on your local NAS. Unofficial third-party package based on the open-source Casdoor project (Apache-2.0 License). Upstream: https://github.com/casdoor/casdoor"
+release_note = "1. Initial release 4.38.0, unmodified packaging of the official Docker Hub multi-arch image casbin/casdoor:4.38.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1000:1000) with built-in SQLite persisted at ./data:/data (/data/casdoor.db), privileged LDAP/LDAPS and unused RADIUS listeners disabled, console logging, and /api/health healthcheck."
+important = "Requires DockerEngine from TOS App Center (port 18101). SECURITY WARNING: Immediately open http://<NAS_IP>:18101 on a trusted LAN after first start to set a strong password for built-in/admin before exposing the service (if migrating an older database with default password 123, change it immediately). Use an HTTPS reverse proxy and set the origin environment variable for public SSO deployments."
+
+[nl-nl]
+name = "Casdoor (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted Identity and Access Management (IAM) and Single Sign-On (SSO) platform supporting OAuth 2.0, OIDC, SAML, CAS, WebAuthn, and MFA with a built-in Web UI and embedded SQLite storage on your local NAS. Unofficial third-party package based on the open-source Casdoor project (Apache-2.0 License). Upstream: https://github.com/casdoor/casdoor"
+release_note = "1. Initial release 4.38.0, unmodified packaging of the official Docker Hub multi-arch image casbin/casdoor:4.38.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1000:1000) with built-in SQLite persisted at ./data:/data (/data/casdoor.db), privileged LDAP/LDAPS and unused RADIUS listeners disabled, console logging, and /api/health healthcheck."
+important = "Requires DockerEngine from TOS App Center (port 18101). SECURITY WARNING: Immediately open http://<NAS_IP>:18101 on a trusted LAN after first start to set a strong password for built-in/admin before exposing the service (if migrating an older database with default password 123, change it immediately). Use an HTTPS reverse proxy and set the origin environment variable for public SSO deployments."
+
+[nb-no]
+name = "Casdoor (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted Identity and Access Management (IAM) and Single Sign-On (SSO) platform supporting OAuth 2.0, OIDC, SAML, CAS, WebAuthn, and MFA with a built-in Web UI and embedded SQLite storage on your local NAS. Unofficial third-party package based on the open-source Casdoor project (Apache-2.0 License). Upstream: https://github.com/casdoor/casdoor"
+release_note = "1. Initial release 4.38.0, unmodified packaging of the official Docker Hub multi-arch image casbin/casdoor:4.38.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1000:1000) with built-in SQLite persisted at ./data:/data (/data/casdoor.db), privileged LDAP/LDAPS and unused RADIUS listeners disabled, console logging, and /api/health healthcheck."
+important = "Requires DockerEngine from TOS App Center (port 18101). SECURITY WARNING: Immediately open http://<NAS_IP>:18101 on a trusted LAN after first start to set a strong password for built-in/admin before exposing the service (if migrating an older database with default password 123, change it immediately). Use an HTTPS reverse proxy and set the origin environment variable for public SSO deployments."
+
+[sv-se]
+name = "Casdoor (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted Identity and Access Management (IAM) and Single Sign-On (SSO) platform supporting OAuth 2.0, OIDC, SAML, CAS, WebAuthn, and MFA with a built-in Web UI and embedded SQLite storage on your local NAS. Unofficial third-party package based on the open-source Casdoor project (Apache-2.0 License). Upstream: https://github.com/casdoor/casdoor"
+release_note = "1. Initial release 4.38.0, unmodified packaging of the official Docker Hub multi-arch image casbin/casdoor:4.38.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1000:1000) with built-in SQLite persisted at ./data:/data (/data/casdoor.db), privileged LDAP/LDAPS and unused RADIUS listeners disabled, console logging, and /api/health healthcheck."
+important = "Requires DockerEngine from TOS App Center (port 18101). SECURITY WARNING: Immediately open http://<NAS_IP>:18101 on a trusted LAN after first start to set a strong password for built-in/admin before exposing the service (if migrating an older database with default password 123, change it immediately). Use an HTTPS reverse proxy and set the origin environment variable for public SSO deployments."
+
+[el-gr]
+name = "Casdoor (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted Identity and Access Management (IAM) and Single Sign-On (SSO) platform supporting OAuth 2.0, OIDC, SAML, CAS, WebAuthn, and MFA with a built-in Web UI and embedded SQLite storage on your local NAS. Unofficial third-party package based on the open-source Casdoor project (Apache-2.0 License). Upstream: https://github.com/casdoor/casdoor"
+release_note = "1. Initial release 4.38.0, unmodified packaging of the official Docker Hub multi-arch image casbin/casdoor:4.38.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1000:1000) with built-in SQLite persisted at ./data:/data (/data/casdoor.db), privileged LDAP/LDAPS and unused RADIUS listeners disabled, console logging, and /api/health healthcheck."
+important = "Requires DockerEngine from TOS App Center (port 18101). SECURITY WARNING: Immediately open http://<NAS_IP>:18101 on a trusted LAN after first start to set a strong password for built-in/admin before exposing the service (if migrating an older database with default password 123, change it immediately). Use an HTTPS reverse proxy and set the origin environment variable for public SSO deployments."
+
+[ro-ro]
+name = "Casdoor (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted Identity and Access Management (IAM) and Single Sign-On (SSO) platform supporting OAuth 2.0, OIDC, SAML, CAS, WebAuthn, and MFA with a built-in Web UI and embedded SQLite storage on your local NAS. Unofficial third-party package based on the open-source Casdoor project (Apache-2.0 License). Upstream: https://github.com/casdoor/casdoor"
+release_note = "1. Initial release 4.38.0, unmodified packaging of the official Docker Hub multi-arch image casbin/casdoor:4.38.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1000:1000) with built-in SQLite persisted at ./data:/data (/data/casdoor.db), privileged LDAP/LDAPS and unused RADIUS listeners disabled, console logging, and /api/health healthcheck."
+important = "Requires DockerEngine from TOS App Center (port 18101). SECURITY WARNING: Immediately open http://<NAS_IP>:18101 on a trusted LAN after first start to set a strong password for built-in/admin before exposing the service (if migrating an older database with default password 123, change it immediately). Use an HTTPS reverse proxy and set the origin environment variable for public SSO deployments."
+
+[th-th]
+name = "Casdoor (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted Identity and Access Management (IAM) and Single Sign-On (SSO) platform supporting OAuth 2.0, OIDC, SAML, CAS, WebAuthn, and MFA with a built-in Web UI and embedded SQLite storage on your local NAS. Unofficial third-party package based on the open-source Casdoor project (Apache-2.0 License). Upstream: https://github.com/casdoor/casdoor"
+release_note = "1. Initial release 4.38.0, unmodified packaging of the official Docker Hub multi-arch image casbin/casdoor:4.38.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1000:1000) with built-in SQLite persisted at ./data:/data (/data/casdoor.db), privileged LDAP/LDAPS and unused RADIUS listeners disabled, console logging, and /api/health healthcheck."
+important = "Requires DockerEngine from TOS App Center (port 18101). SECURITY WARNING: Immediately open http://<NAS_IP>:18101 on a trusted LAN after first start to set a strong password for built-in/admin before exposing the service (if migrating an older database with default password 123, change it immediately). Use an HTTPS reverse proxy and set the origin environment variable for public SSO deployments."
+
+[vi-vn]
+name = "Casdoor (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted Identity and Access Management (IAM) and Single Sign-On (SSO) platform supporting OAuth 2.0, OIDC, SAML, CAS, WebAuthn, and MFA with a built-in Web UI and embedded SQLite storage on your local NAS. Unofficial third-party package based on the open-source Casdoor project (Apache-2.0 License). Upstream: https://github.com/casdoor/casdoor"
+release_note = "1. Initial release 4.38.0, unmodified packaging of the official Docker Hub multi-arch image casbin/casdoor:4.38.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1000:1000) with built-in SQLite persisted at ./data:/data (/data/casdoor.db), privileged LDAP/LDAPS and unused RADIUS listeners disabled, console logging, and /api/health healthcheck."
+important = "Requires DockerEngine from TOS App Center (port 18101). SECURITY WARNING: Immediately open http://<NAS_IP>:18101 on a trusted LAN after first start to set a strong password for built-in/admin before exposing the service (if migrating an older database with default password 123, change it immediately). Use an HTTPS reverse proxy and set the origin environment variable for public SSO deployments."
+
+[id-id]
+name = "Casdoor (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted Identity and Access Management (IAM) and Single Sign-On (SSO) platform supporting OAuth 2.0, OIDC, SAML, CAS, WebAuthn, and MFA with a built-in Web UI and embedded SQLite storage on your local NAS. Unofficial third-party package based on the open-source Casdoor project (Apache-2.0 License). Upstream: https://github.com/casdoor/casdoor"
+release_note = "1. Initial release 4.38.0, unmodified packaging of the official Docker Hub multi-arch image casbin/casdoor:4.38.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1000:1000) with built-in SQLite persisted at ./data:/data (/data/casdoor.db), privileged LDAP/LDAPS and unused RADIUS listeners disabled, console logging, and /api/health healthcheck."
+important = "Requires DockerEngine from TOS App Center (port 18101). SECURITY WARNING: Immediately open http://<NAS_IP>:18101 on a trusted LAN after first start to set a strong password for built-in/admin before exposing the service (if migrating an older database with default password 123, change it immediately). Use an HTTPS reverse proxy and set the origin environment variable for public SSO deployments."
+
+[ar-sa]
+name = "Casdoor (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted Identity and Access Management (IAM) and Single Sign-On (SSO) platform supporting OAuth 2.0, OIDC, SAML, CAS, WebAuthn, and MFA with a built-in Web UI and embedded SQLite storage on your local NAS. Unofficial third-party package based on the open-source Casdoor project (Apache-2.0 License). Upstream: https://github.com/casdoor/casdoor"
+release_note = "1. Initial release 4.38.0, unmodified packaging of the official Docker Hub multi-arch image casbin/casdoor:4.38.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1000:1000) with built-in SQLite persisted at ./data:/data (/data/casdoor.db), privileged LDAP/LDAPS and unused RADIUS listeners disabled, console logging, and /api/health healthcheck."
+important = "Requires DockerEngine from TOS App Center (port 18101). SECURITY WARNING: Immediately open http://<NAS_IP>:18101 on a trusted LAN after first start to set a strong password for built-in/admin before exposing the service (if migrating an older database with default password 123, change it immediately). Use an HTTPS reverse proxy and set the origin environment variable for public SSO deployments."
+
+[he-il]
+name = "Casdoor (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted Identity and Access Management (IAM) and Single Sign-On (SSO) platform supporting OAuth 2.0, OIDC, SAML, CAS, WebAuthn, and MFA with a built-in Web UI and embedded SQLite storage on your local NAS. Unofficial third-party package based on the open-source Casdoor project (Apache-2.0 License). Upstream: https://github.com/casdoor/casdoor"
+release_note = "1. Initial release 4.38.0, unmodified packaging of the official Docker Hub multi-arch image casbin/casdoor:4.38.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1000:1000) with built-in SQLite persisted at ./data:/data (/data/casdoor.db), privileged LDAP/LDAPS and unused RADIUS listeners disabled, console logging, and /api/health healthcheck."
+important = "Requires DockerEngine from TOS App Center (port 18101). SECURITY WARNING: Immediately open http://<NAS_IP>:18101 on a trusted LAN after first start to set a strong password for built-in/admin before exposing the service (if migrating an older database with default password 123, change it immediately). Use an HTTPS reverse proxy and set the origin environment variable for public SSO deployments."
